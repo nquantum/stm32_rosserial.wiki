@@ -7,5 +7,5 @@ Purpose is to separate 3-modes to choose and simple adapt.
 
 My knowledge in git still new and fresh, so commit name or branch might be confuse. But still timeline is to code polling -> interrupt -> dma and tag it into version or maybe name.
 
-In the end will combine them together and choose mode: polling, interrupt or dma by #define <mode> 
+In the end will combine them together and choose mode: polling, interrupt or dma by #define mode
 
