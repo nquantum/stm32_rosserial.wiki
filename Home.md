@@ -10,4 +10,4 @@ My knowledge in git still new and fresh, so commit name or branch might be confu
 In the end will combine them together and choose mode: polling, interrupt or dma by #define mode
 
 recommend use: 
-  -> dma since it latest and can use all mode by comment out code -> interupt still good > master it is the first code in polling only
+From -> dma since it latest and can use all mode by comment out code -> interupt still good -> master it is the first code in polling only
